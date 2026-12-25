@@ -1,5 +1,5 @@
 const prefix = 'czolem:' + self.registration.scope
-const version = prefix + 'eb2ca1bf9837'
+const version = prefix + '7b4b6b48246b'
 const assets = ["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"]
 
 self.addEventListener('install', event => {
